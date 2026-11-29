@@ -1,0 +1,16 @@
+[package]
+name = "needle-window"
+version = "0.1.0"
+description = "A free desktop music and lyric experience"
+authors = ["Needle Window contributors"]
+edition = "2021"
+
+[lib]
+name = "needle_window_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
