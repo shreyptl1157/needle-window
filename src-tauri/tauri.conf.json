@@ -1,0 +1,33 @@
+{
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "productName": "Needle Window",
+  "version": "0.1.0",
+  "identifier": "app.needlewindow.desktop",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Needle Window",
+        "width": 1320,
+        "height": 860,
+        "minWidth": 980,
+        "minHeight": 680,
+        "decorations": false,
+        "center": true,
+        "backgroundColor": "#10100f"
+      }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "shortDescription": "A free desktop music and lyric experience",
+    "category": "Music"
+  }
+}
